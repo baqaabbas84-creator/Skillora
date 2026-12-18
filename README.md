@@ -1,54 +1,64 @@
+<div align="center">
+
 # Skillora – Learn Skills. Build Futures.
 
-Skillora is a modern, AI-powered learning and career development platform built for college students and young professionals. It helps learners master industry-relevant skills, follow structured career roadmaps, and prepare for technical interviews.
+**An AI-powered learning and career development platform built for college students and young professionals.**
+
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Lucide Icons](https://img.shields.io/badge/Lucide_React-Icons-F56565?style=for-the-badge)
+
+</div>
 
 ---
 
-## Key Features
+## Overview
 
-- **Modern SaaS UI & Dark/Light Mode**: Clean, vibrant design with smooth animations, gradient accents, and a persistent Light/Dark theme toggle.
-- **Interactive Course Catalog**: Filter courses by category (*Development*, *AI & Data*, *Design*, *CS Fundamentals*) or search in real time, with detailed course preview modals.
-- **Career Path Roadmaps**: Dedicated tracks for Frontend Developer, Backend Developer, Full Stack Developer, Data Scientist, Software Engineer, and UI/UX Designer.
-- **Interactive 4-Step Learning Flow**: Clickable step-by-step guide from choosing a career goal to becoming career-ready.
-- **Learning Resources & FAQ**: Curated coding resources, interview prep guides, resume tips, and an interactive FAQ accordion.
-- **Frontend Auth & Contact Form**: Sign Up / Login modal that displays the user's name in the navbar, plus a validated contact form and newsletter subscription UI.
+**Skillora** bridges the gap between classroom theory and industry expectations. It combines structured skill tracks, real-world project roadmaps, and interview preparation resources inside a fast, responsive SaaS-style web experience.
 
 ---
 
-## Tech Stack
+## Highlights & Interactive Features
 
-- **Frontend**: React.js (Vite)
-- **Styling**: Tailwind CSS v4
-- **Icons**: Lucide React
+| Feature | What It Does |
+| :--- | :--- |
+| **Light & Dark Mode** | Seamless theme switcher in the navbar with `localStorage` persistence |
+| **Smart Course Explorer** | Live search bar + category filter pills with interactive course detail modals |
+| **Career Path Roadmaps** | Role-specific tracks with required skills for 6 modern tech careers |
+| **Interactive 4-Step Flow** | Clickable step-by-step cards showing how learners go from goal to job-ready |
+| **Instant Account Preview** | Sign Up / Login modal that displays the user's name directly in the navbar |
+| **FAQ & Contact Hub** | Expandable FAQ accordion, validated contact form, and newsletter signup |
 
 ---
 
-## Getting Started
+<details>
+<summary><strong>Explore Included Courses (6 Tracks)</strong></summary>
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/baqaabbas84-creator/Skillora.git
-   cd Skillora
-   ```
+- **Web Development** — HTML, CSS, JavaScript, React, and responsive UI architecture
+- **Java Programming** — OOP, collections, exception handling, and backend logic
+- **Data Structures & Algorithms** — Arrays, trees, graphs, dynamic programming, and interview patterns
+- **Artificial Intelligence** — Machine learning fundamentals, neural networks, and applied AI
+- **UI/UX Design** — User research, wireframing, design systems, and prototyping
+- **Data Analytics** — SQL, Python, spreadsheet modeling, and interactive dashboards
 
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
+</details>
 
-3. **Run the development server**
-   ```bash
-   npm run dev
-   ```
+<details>
+<summary><strong>Explore Career Paths (6 Roles)</strong></summary>
 
-4. **Build for production**
-   ```bash
-   npm run build
-   ```
+- **Frontend Developer** (`React.js`, `Tailwind CSS`, `TypeScript`, `Web Performance`)
+- **Backend Developer** (`Java / Node.js`, `REST APIs`, `SQL & NoSQL`, `System Design`)
+- **Full Stack Developer** (`React & Node`, `Databases`, `Auth & Security`, `Cloud Deployment`)
+- **Data Scientist** (`Python`, `Machine Learning`, `Statistics`, `Data Visualization`)
+- **Software Engineer** (`DSA`, `OOP Design`, `Git & CI/CD`, `Problem Solving`)
+- **UI/UX Designer** (`Figma`, `User Research`, `Design Systems`, `Prototyping`)
+
+</details>
 
 ---
 
 ## Contact
 
-- **Email**: skillora41@gmail.com
+- **Email**: `skillora41@gmail.com`
 - **Location**: Kanpur, India
